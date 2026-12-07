@@ -1,0 +1,4 @@
+interface:
+  display_name: "AG-UI"
+  short_description: "Implement the AG-UI protocol stack"
+  default_prompt: "Use $ag-ui to map the required agent-to-frontend event flow first, verify the current AG-UI protocol docs, then implement or review the transport and message handling."

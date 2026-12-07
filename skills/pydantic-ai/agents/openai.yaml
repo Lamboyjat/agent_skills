@@ -1,0 +1,4 @@
+interface:
+  display_name: "PydanticAI"
+  short_description: "Design typed agents with PydanticAI"
+  default_prompt: "Use $pydantic-ai to choose the right PydanticAI pattern and implement it with typed outputs, tools, and evaluation."

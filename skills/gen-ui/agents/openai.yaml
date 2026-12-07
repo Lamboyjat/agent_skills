@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gen UI"
+  short_description: "Design and ship generative UI flows"
+  default_prompt: "Use $gen-ui to choose the right generative-UI pattern first, then design or implement the component protocol, state boundaries, and safety constraints."

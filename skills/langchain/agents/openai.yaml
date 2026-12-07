@@ -1,0 +1,4 @@
+interface:
+  display_name: "LangChain"
+  short_description: "Design LangChain agents and RAG systems"
+  default_prompt: "Use $langchain to choose the right LangChain pattern and implement it with agents, retrieval, and integration best practices."

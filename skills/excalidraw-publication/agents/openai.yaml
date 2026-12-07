@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excalidraw Publication Figures"
+  short_description: "Editable diagrams in the established publication style"
+  default_prompt: "Use $excalidraw-publication to create or revise this figure with our standard styling, physical size, and separate editable and print outputs."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub Issue Workflow"
+  short_description: "Coordinate issue fixes and safe, verified PR merges"
+  default_prompt: "Use $github-issue-workflow to coordinate actionable GitHub issues, preserve local work, and merge verified fixes through the repository's rules."
+policy:
+  allow_implicit_invocation: true

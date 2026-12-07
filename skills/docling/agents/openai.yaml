@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docling"
+  short_description: "Parse, convert, and chunk documents with Docling"
+  default_prompt: "Use $docling to add or troubleshoot Docling-based document parsing, conversion, chunking, or MCP integration."

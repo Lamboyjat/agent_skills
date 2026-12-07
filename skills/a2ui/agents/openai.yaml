@@ -1,0 +1,4 @@
+interface:
+  display_name: "A2UI"
+  short_description: "Build apps with the A2UI protocol"
+  default_prompt: "Use $a2ui to pin the target A2UI version first, then implement or review the host catalog, declarative screens, data model, and action wiring."

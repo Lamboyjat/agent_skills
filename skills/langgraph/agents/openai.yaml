@@ -1,0 +1,4 @@
+interface:
+  display_name: "LangGraph"
+  short_description: "Build durable stateful workflows in LangGraph"
+  default_prompt: "Use $langgraph to choose the right graph pattern and implement durable stateful workflows with memory and interrupts."

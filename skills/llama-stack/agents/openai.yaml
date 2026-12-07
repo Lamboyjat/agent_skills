@@ -1,0 +1,4 @@
+interface:
+  display_name: "Llama Stack"
+  short_description: "Design Llama Stack architectures and APIs"
+  default_prompt: "Use $llama-stack to choose the right Llama Stack distribution and implement a provider-aware, API-compatible solution."

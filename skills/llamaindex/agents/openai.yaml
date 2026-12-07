@@ -1,0 +1,4 @@
+interface:
+  display_name: "LlamaIndex"
+  short_description: "Design LlamaIndex agents and RAG systems"
+  default_prompt: "Use $llamaindex to choose the best LlamaIndex pattern and implement it with Framework, Use Cases, and LlamaAgents guidance."

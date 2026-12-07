@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "name": "Novia Presentation Design Tokens",
+    "version": "1.0.0",
+    "source_checked": "2026-09-04",
+    "official_source": "https://www.novia.fi/om-oss/grafisk-profil",
+    "note": "Colors and primary typeface are official Novia profile values. Spacing, sizing, motion, and slide grid are presentation-system extensions."
+  },
+  "typography": {
+    "primary_font": "Be Vietnam Pro",
+    "fallback_font": "Arial",
+    "sizes_pt": {
+      "hero_min": 44,
+      "hero_max": 54,
+      "slide_title_min": 32,
+      "slide_title_max": 38,
+      "section_heading_min": 26,
+      "section_heading_max": 30,
+      "body_min": 18,
+      "body_default": 20,
+      "body_max": 22,
+      "supporting_min": 16,
+      "supporting_max": 18,
+      "chart_label_min": 14,
+      "chart_label_max": 18,
+      "caption_min": 11,
+      "caption_max": 13,
+      "footer_min": 10,
+      "footer_max": 12
+    }
+  },
+  "palette": {
+    "novia_red": "#FF1325",
+    "novia_dark_red": "#82000F",
+    "black": "#000000",
+    "gray": "#666666",
+    "light_gray": "#D3D3D3",
+    "white": "#FFFFFF"
+  },
+  "slide": {
+    "aspect_ratio": "16:9",
+    "width_in": 13.333,
+    "height_in": 7.5,
+    "margins_in": {
+      "left": 0.72,
+      "right": 0.72,
+      "top": 0.55,
+      "bottom": 0.5
+    },
+    "grid_columns": 12,
+    "gutter_in_min": 0.18,
+    "gutter_in_max": 0.22
+  },
+  "spacing_pt": {
+    "xs": 4,
+    "s": 8,
+    "m": 16,
+    "l": 24,
+    "xl": 32,
+    "2xl": 48,
+    "3xl": 64
+  },
+  "motion_ms": {
+    "slide_fade_min": 200,
+    "slide_fade_max": 300,
+    "object_fade_min": 150,
+    "object_fade_max": 250,
+    "stagger_min": 80,
+    "stagger_max": 120,
+    "max_major_animation_groups": 2
+  },
+  "logo": {
+    "allowed_corners": ["upper-left", "lower-left"],
+    "minimum_edge_distance_monogram_height_ratio": 0.75,
+    "light_background_variant": "black",
+    "dark_background_variant": "white"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CopilotKit"
+  short_description: "Build and debug CopilotKit apps"
+  default_prompt: "Use $copilotkit to plan the CopilotKit architecture first, pull the current official docs, then implement or review the relevant agent, runtime, and UI integration."

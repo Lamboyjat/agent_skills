@@ -52,6 +52,16 @@ Excalidraw fixed-radius corners use `roundness: {"type": 3, "value": radius_px}`
 
 Retain the same palette, typography, icons, and physical width. Use faint warm card fills to separate components from the white page. Make major layer dividers visibly darker than card fills. Tier labels belong in a consistent left gutter when the figure uses tiers.
 
+### Space use and flow semantics
+
+- Derive the canvas bounds from the final composition rather than copying the whitespace of a reference bitmap. At a fixed publication width, excess height consumes manuscript space without improving label legibility.
+- After the first render, inspect every quadrant for unused space. Tighten outer boundaries and vertical gaps when the content allows it; prefer a shorter figure with larger readable type to a tall figure with an empty lower band.
+- Keep related rows and columns aligned, use consistent outer padding, and leave enough clear line around arrowheads that their direction remains visible at final print size.
+- Verify every connector's start, end, and direction against the implementation or user-confirmed workflow. Use a double-ended arrow only when both directions are actually supported, and do not attach a flow to a nearby component that merely looks plausible.
+- Route distinct interfaces separately. For example, a client polling a backend file route should terminate at the storage or retrieval boundary, not at an adjacent protocol interface that handles a different flow.
+- Put connector labels on a clear segment with a small opaque background when necessary. Keep the label away from arrowheads and crossings, and include acknowledgements or other return-state traffic when the evidence supports it.
+- If numbered markers replace inline descriptions, require the manuscript caption or a nearby legend to define both direction and payload for every number.
+
 For document medallion layers, color the datasheet drawings rather than only their headings:
 
 | Layer | Surface | Border | Region highlight |

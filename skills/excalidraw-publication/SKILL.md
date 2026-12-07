@@ -45,6 +45,8 @@ Read [references/export.md](references/export.md) before producing outputs. It e
 
 Inspect the native render and PDF preview, at final size and enlarged around changed details. Confirm that the native scene and SVG tell the same story, labels and checks fit their cells, arrowheads are visible, and both color and outline choices remain consistent. Where geometry permits, compare actual text bounds with nearby borders and checkmarks. Successful automated export does not replace this visual check.
 
+For architecture and topology figures, also audit each arrow against the source-defined direction and endpoint, then crop unused canvas space before final export. Do not preserve empty margins merely because they appeared in a reference bitmap; prefer a shorter physical height and larger readable text when the content permits it.
+
 Keep the source, SVG, PDF, and PNG synchronized. For text edits, update native `text`, `originalText`, and measured width as well as the SVG text. Use escaped Unicode in JSON and XML character references where the project requires ASCII source; the rendered degree symbol must still be visible.
 
 ## Deliver

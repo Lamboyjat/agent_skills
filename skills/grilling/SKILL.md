@@ -3,8 +3,13 @@ name: grilling
 description: Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.
 ---
 
-Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+Identify the plan under review and its target outcome. Walk the decision tree in dependency order: settle goals and constraints before interfaces, rollout, validation, and failure modes. Follow the user's answer to the next unresolved decision.
 
-Ask the questions one at a time, waiting for feedback on each question before continuing. Asking multiple questions at once is bewildering.
+Ask one concrete question per turn, then wait. Challenge contradictions and hidden assumptions; when the answer is "it depends", name the dependency. Format each interview turn as:
 
-If a question can be answered by exploring the codebase, explore the codebase instead.
+Question: <one question>
+Recommended answer: <your recommendation and why>
+
+If the codebase can answer the question, inspect it instead. Use what you verified to sharpen the next question.
+
+Stop when the critical decisions are resolved or explicitly recorded as unknown. Summarize the agreed decisions, remaining risks or open questions, and next steps in dependency order.

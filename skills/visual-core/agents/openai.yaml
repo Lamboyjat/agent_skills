@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Core"
+  short_description: "Build HTML decks, diagrams, and publication figures"
+  default_prompt: "Use $visual-core to create a browser presentation or a reusable technical figure."
